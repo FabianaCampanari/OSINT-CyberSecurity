@@ -1,6 +1,6 @@
 # Guia Completo de Ferramentas Essenciais de Cibersegurança & OSINT
 
-Este documento reúne um panorama prático e detalhado sobre 12 ferramentas e plataformas indispensáveis para profissionais de cibersegurança, pesquisadores de inteligência de fontes abertas (OSINT) e hackers éticos, baseado nas fontes do projeto.
+Este documento reúne um panorama prático e detalhado sobre 13 ferramentas e plataformas indispensáveis para profissionais de cibersegurança, pesquisadores de inteligência de fontes abertas (OSINT) e hackers éticos, baseado nas fontes do projeto.
 
 ---
 
@@ -20,6 +20,7 @@ Este documento reúne um panorama prático e detalhado sobre 12 ferramentas e pl
 | **10** | **[AbuseIPDB](https://www.abuseipdb.com)** | Community database tracking reported malicious IP activity (SSH brute force, DDoS, web scraping) with threat confidence scores. | **Free & Paid** (Free for lookups and community reporting; paid API plans). |
 | **11** | **[Cisco Talos Intelligence](https://talosintelligence.com)** | Enterprise threat portal providing IP, domain, and file hash reputation lookups using Cisco's global threat telemetry. | **Free** (Free public access; no account required for basic lookups). |
 | **12** | **[IPinfo](https://ipinfo.io)** | IP intelligence service providing city-level geolocation, ISP/ASN details, and detection of VPNs, Tor exit nodes, and proxies. | **Free & Paid** (Generous free tier; paid professional API subscriptions). |
+| **13** | **[UserSearch](https://usersearch.com/)** | Username, email and phone research with premium data sources integrated into one platform. Results are leads to corroborate. | **Free & Paid** (Some username checks need no account; full access requires an account and premium data is paid). |
 
 ---
 
@@ -96,6 +97,15 @@ Este documento reúne um panorama prático e detalhado sobre 12 ferramentas e pl
 * **Descrição:** Serviço de geolocalização e inteligência sobre endereços IP.
 * **O que identifica:** Cidade, provedor (ISP), número de sistema autônomo (ASN), além de identificação de proxies, VPNs e nós de saída Tor.
 * **Aplicações práticas:** Enriquecimento de logs de segurança e verificação de origem de tráfego de rede.
+
+---
+
+### 13. UserSearch
+* **Link:** [UserSearch](https://usersearch.com/)
+* **Descrição:** Plataforma de pesquisa de nomes de usuário, e-mails e telefones que reúne fontes de dados premium em um só ambiente.
+* **O que oferece:** Pistas sobre perfis e identificadores para revisão pelo investigador; uma correspondência não comprova identidade.
+* **Acesso:** Algumas pesquisas de nomes de usuário dispensam conta. O acesso completo exige uma conta e os dados premium são pagos.
+* **Aplicações práticas:** Pesquisa de identificadores em investigações autorizadas, com conferência dos resultados nas fontes originais e registro de sua proveniência.
 
 ---
 
