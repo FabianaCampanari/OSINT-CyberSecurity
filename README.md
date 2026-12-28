@@ -160,7 +160,7 @@ Open Source Intelligence (OSINT) tools are essential for identifying digital foo
  ┗ 📄setup.sh                 → Shell script to set up environment
 ```
 
-<br>
+<br><br>
 
 
 ##  [Featured Tools]()
