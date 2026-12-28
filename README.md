@@ -174,7 +174,16 @@ Open Source Intelligence (OSINT) tools are essential for identifying digital foo
 
 <br>
 
+### 👤[UserSearch]()
 
+Username, email and phone lookup across thousands of sites.
+
+[Website](https://usersearch.com)
+
+
+#
+
+<br>
 
 ### 🔍 [Shodan]()
 
