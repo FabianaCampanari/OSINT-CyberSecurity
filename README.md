@@ -65,6 +65,16 @@ GREEN
 
 <br><br>
 
+
+> [!TIP]
+>
+> [Epstein records  - Released by the Justice Department, the FBI and Congress](https://epsteinnetwork.org/)
+>
+> 
+
+
+<br><br>
+
 https://github.com/user-attachments/assets/3ecf0824-06c3-4e76-aa78-33888fc6b0a3
 
 
