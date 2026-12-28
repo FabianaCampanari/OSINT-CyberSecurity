@@ -63,7 +63,7 @@ GREEN
 > Proteger as Crianças é [Responsabilidade de Todos]().
 
 
-<br><br>
+<br><br><br><br>
 
 
 > [!TIP]
@@ -73,7 +73,7 @@ GREEN
 > 
 
 
-<br><br>
+<br><br><br><br>
 
 https://github.com/user-attachments/assets/3ecf0824-06c3-4e76-aa78-33888fc6b0a3
 
@@ -132,14 +132,7 @@ If you suspect or know of child abuse:
 
 
 
-<br><br>
-
-
-
-
-
-
-<br><br>
+<br><br><br>
 
 
 
